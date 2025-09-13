@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="da">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="robots" content="noindex" />
+    <title>Operativsystemer</title>
+    <link rel="stylesheet" href="generel.css" />
+    <link rel="stylesheet" href="layout.css" />
+  </head>
+  <body>
+    <header>
+      <div class="logo">
+        <a href="/">
+          <img src="SAa90cc3c5c395.png" alt="Logo" />
+        </a>
+      </div>
+      <nav>
+        <ul class="menu">
+          <li><a href="index.html">Forside</a></li>
+          <li><a href="min_computer.html">Min Computer</a></li>
+          <li><a href="operativsystemer.html">Operativsystemer</a></li>
+          <li><a href="komponenter.html">Komponenter</a></li>
+          <li><a href="galleri.html">Galleri</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <!-- Grid 5-3: venstre 3x, højre 1x -->
+      <section class="grid_5-3">
+        <!-- Venstre stor boks (3 dele bred) -->
+        <div class="left">
+          <!-- Øverste: grid 2-3 -->
+          <section class="grid_2-3">
+            <div class="boks-left">
+              <img src="computer-old.webp" alt="Gammel Mac computer" />
+            </div>
+            <div class="boks-right">
+              <h2>Mac</h2>
+              <p>
+                Ikke alle tænker over, at 'Mac' er en forkortelse af
+                'Macintosh'. Operativsystemet har en historie, der begynder i
+                1984, hvor den personlige computer (PC) ikke var alles eje.
+              </p>
+              <p>
+                I dag er sagen en anden: De fleste mennesker kan i 2022
+                forventes at have mindst én computer. For nogle er det en
+                mobiltelefon, for andre en laptop og for andre igen en
+                stationær. Og langt de fleste danskere har også mere end én
+                computer i deres hjem.
+              </p>
+              <p>
+                De nyeste Mac computere bruger styresystemet macOS, der er et
+                UNIX-operativsystem. Seneste version er macOS 12.5 fra d. 20.
+                juli, 2022. Mest spændende er nok det skifte, Apple begyndte på
+                i 2020 med Apple M1-processoren, hvor de før brugte Intel Core
+                processorer.
+              </p>
+            </div>
+          </section>
+
+          <!-- Nederste: grid 3-2 -->
+          <section class="grid_3-2">
+            <div class="boks-left">
+              <h2>Windows</h2>
+              <p>
+                Fra Microsoft har vi styresystemet Windows. Det er udbredt til
+                mange PC-mærker. Windows vs Mac kan opleves som en
+                (smags-)religion, men det er to forskellige systemer, som kræver
+                tid at lære. Windows 11 er nyeste version.
+              </p>
+              <p>
+                En computer med Windows er ofte billigere end én med macOS, men
+                de fleste foretrækker enten det ene eller andet. Der er klart
+                flere computere med Windows end med macOS.
+              </p>
+              <p>
+                Statistik over styresystemer findes hos
+                <a
+                  href="https://www.w3schools.com/browsers/browsers_os.asp"
+                  target="_blank"
+                  rel="noopener"
+                  >W3Schools OS statistik</a
+                >.
+              </p>
+            </div>
+            <div class="boks-right order">
+              <img src="windows.webp" alt="Windows computer" />
+            </div>
+          </section>
+        </div>
+
+        <!-- Højre boks (1 del bred) -->
+        <div class="right">
+          <img src="tablet.webp" alt="Tablet eller mobil enhed" />
+          <h2>Tablets og mobiler</h2>
+          <p>
+            Tablets og mobiltelefoner har også styresystemer. En smartphone har
+            typisk iOS (Apple) eller Android (forskellige mærker). For år
+            tilbage fandtes Windows Mobile. Nogle tech-nørder installerer Linux
+            på deres telefon, fx Ubuntu Touch. Apple har iPadOS til tabletter.
+          </p>
+        </div>
+      </section>
+    </main>
+
+    <script>
+      const images = document.querySelectorAll("img");
+
+      function revealImages() {
+        const windowHeight = window.innerHeight;
+        images.forEach((img) => {
+          const imageTop = img.getBoundingClientRect().top;
+          if (imageTop < windowHeight - 50) {
+            img.classList.add("visible");
+          }
+        });
+      }
+
+      window.addEventListener("scroll", revealImages);
+      window.addEventListener("load", revealImages);
+    </script>
+
+    <footer>
+      <p>&copy; 2025 Lavet af Sofie Amalie Holst</p>
+    </footer>
+  </body>
+</html>

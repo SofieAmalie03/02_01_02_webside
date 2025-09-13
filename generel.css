@@ -1,0 +1,137 @@
+/* ---------- Variabler ---------- */
+:root {
+  --text-color: #333;
+  --bg-light: #d7c2b9;
+  --bg-dark: #222;
+  --primary: #948b7a;
+  --radius: 10px;
+  --transition: 0.3s ease;
+  --font-main: "Segoe UI", Roboto, Arial, sans-serif; /* brødtekst */
+  --font-heading: "Merriweather", serif; /* overskrifter */
+  --heading-color: #5a3e36; /* farve til overskrifter */
+}
+
+/* Body & typografi */
+body {
+  font-family: var(--font-main);
+  color: var(--text-color);
+  line-height: 1.7;
+  background: #f2e5d3;
+}
+
+/* Overskrifter generelt */
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: var(--font-heading);
+  color: var(--heading-color);
+  margin-top: 0;
+  margin-bottom: 0.8rem;
+}
+
+/* Links */
+a {
+  color: var(--primary);
+  text-decoration: none;
+  transition: color var(--transition);
+}
+a:hover {
+  color: #94745d;
+  text-decoration: underline;
+}
+
+/* Header & navigation styling */
+header {
+  padding: 1rem 2rem;
+  background: var(--bg-light);
+  border-bottom: 1px solid #ddd;
+}
+header h1 {
+  margin-bottom: 0.5rem;
+  font-size: 1.8rem;
+}
+nav a {
+  padding: 0.3rem 0.6rem;
+  border-radius: var(--radius);
+  transition: background var(--transition), color var(--transition);
+}
+nav a:hover {
+  background: var(--primary);
+  color: #fff;
+}
+nav a.active {
+  font-weight: bold;
+  background: var(--primary);
+  color: #fff;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 1.5rem;
+  background: var(--bg-light);
+  margin-top: 3rem;
+  font-size: 0.9rem;
+  color: #666;
+}
+
+/* Knapper */
+.btn {
+  display: inline-block;
+  padding: 0.7rem 1.2rem;
+  border: none;
+  border-radius: var(--radius);
+  background: var(--primary);
+  color: #fff;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background var(--transition);
+}
+.btn:hover {
+  background: #6c5236;
+}
+
+/* Billeder */
+img {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: var(--radius);
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+/* Scroll reveal animation */
+img {
+  opacity: 0;
+  transform: translateY(40px);
+  transition: all 0.65s ease-out;
+}
+img.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Fakta-bokse styling */
+.facts {
+  margin-top: 1.5rem;
+}
+.fact {
+  background: var(--bg-light);
+  padding: 1rem;
+  border-radius: var(--radius);
+  text-align: center;
+  font-weight: bold;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.1);
+}
+
+/* Overskrifter generelt */
+h2 {
+  margin-top: 0;
+  margin-bottom: 0.8rem;
+}
+p {
+  margin-bottom: 1rem;
+}

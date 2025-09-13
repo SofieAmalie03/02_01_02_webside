@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="da">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="robots" content="noindex" />
+    <title>Galleri</title>
+    <link rel="stylesheet" href="generel.css" />
+    <link rel="stylesheet" href="layout.css" />
+  </head>
+  <body>
+    <header>
+      <div class="logo">
+        <a href="/">
+          <img src="SAa90cc3c5c395.png" alt="Logo" />
+        </a>
+      </div>
+      <nav>
+        <ul class="menu">
+          <li><a href="index.html">Forside</a></li>
+          <li><a href="min_computer.html">Min Computer</a></li>
+          <li><a href="operativsystemer.html">Operativsystemer</a></li>
+          <li><a href="komponenter.html">Komponenter</a></li>
+          <li><a href="galleri.html">Galleri</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <!-- Øverste lille section -->
+      <section class="grid_1-1">
+        <h1>Galleri</h1>
+        <div>
+          <h2>Udseende</h2>
+          <p>
+            Computere kan se meget forskellige ud, men nogle gange også meget
+            ens. Her kan du se eksempler på forskellige computers designs og
+            bemærke forskelle og ligheder.
+          </p>
+        </div>
+      </section>
+
+      <section class="grid_1-1-1-1">
+        <img src="macbook.webp" alt="MacBook laptop" class="g1" />
+        <img src="code.webp" alt="Kode på en skærm" class="g4" />
+        <img
+          src="desktop-setup.webp"
+          alt="Desktop-setup med flere skærme"
+          class="g3"
+        />
+        <img src="apple-84.webp" alt="Gammel Apple-computer" class="g6" />
+        <img src="intel-chip.webp" alt="Intel-processor" class="g5" />
+        <img src="keyboard.webp" alt="Tastatur" class="g2" />
+      </section>
+    </main>
+
+    <script>
+      const images = document.querySelectorAll("img");
+
+      function revealImages() {
+        const windowHeight = window.innerHeight;
+        images.forEach((img) => {
+          const imageTop = img.getBoundingClientRect().top;
+          if (imageTop < windowHeight - 50) {
+            img.classList.add("visible");
+          }
+        });
+      }
+
+      window.addEventListener("scroll", revealImages);
+      window.addEventListener("load", revealImages);
+    </script>
+
+    <footer>
+      <p>&copy; 2025 Lavet af Sofie Amalie Holst</p>
+    </footer>
+  </body>
+</html>

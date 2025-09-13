@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="da">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Min computer</title>
+
+    <link rel="stylesheet" href="generel.css" />
+    <link rel="stylesheet" href="layout.css" />
+  </head>
+  <body>
+    <header>
+      <div class="logo">
+        <a href="/">
+          <img src="SAa90cc3c5c395.png" alt="Logo" />
+        </a>
+      </div>
+      <nav>
+        <ul class="menu">
+          <li><a href="index.html">Forside</a></li>
+          <li><a href="min_computer.html">Min Computer</a></li>
+          <li><a href="operativsystemer.html">Operativsystemer</a></li>
+          <li><a href="komponenter.html">Komponenter</a></li>
+          <li><a href="galleri.html">Galleri</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main class="page min-computer">
+      <!-- Sideoverskrift -->
+      <h1>Min computer</h1>
+
+      <!-- Grid layout: to kolonner -->
+      <section class="grid_1-1">
+        <!-- Venstre boks: billede -->
+
+        <img src="mojitodyr-kopi.png" alt="Billede af min computer" />
+
+        <!-- Højre boks: tekst -->
+        <div>
+          <h2>Type</h2>
+          <p>
+            Min computer er en MacBook Pro M4, og den er super god til Netflix
+            og skoleprojekter. Den jeg havde før var fra 9.klasse og kunne
+            simplethen ikke mere.
+          </p>
+
+          <h2>Specifikationer</h2>
+          <p>
+            Chip: Apple M4 (10-core CPU, 10-core GPU, 16-core Neural Engine)<br />
+            Skærm: 14" Liquid Retina XDR, 120 Hz (ProMotion), P3, HDR<br />
+            RAM: 16-12 GB Unified Memory<br />
+            Lager: 512 GB – 2 TB SSD<br />
+            Porte: Thunderbolt 4, HDMI, SDXC, MagSafe 3, hovedtelefon
+          </p>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <p>&copy; 2025 Lavet af Sofie Amalie Holst</p>
+    </footer>
+
+    <script>
+      const images = document.querySelectorAll("img");
+      function revealImages() {
+        const h = window.innerHeight;
+        images.forEach((img) => {
+          const top = img.getBoundingClientRect().top;
+          if (top < h - 50) img.classList.add("visible");
+        });
+      }
+      window.addEventListener("scroll", revealImages);
+      window.addEventListener("load", revealImages);
+    </script>
+  </body>
+</html>
